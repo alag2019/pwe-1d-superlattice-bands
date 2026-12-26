@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Bands and transmission of 1D photonic superlattices"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Alagappan"
+      given-names: "G."
+    - family-names: "Png"
+      given-names: "C. E."
+  title: "Flat Bands of Optical Dielectric Beats"
+  journal: "J. Opt. Soc. Am. A"
+  volume: 35
+  start: "794"
+  year: 2018
+  doi: "10.1364/JOSAA.35.000794"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Png"
+        given-names: "C. E."
+    title: "Doubly Resonant Optical Periodic Structure"
+    journal: "Scientific Reports"
+    volume: 6
+    start: "20590"
+    year: 2016
+    doi: "10.1038/srep20590"
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Png"
+        given-names: "C. E."
+    title: "Broadband Slow Light in One-Dimensional Logically Combined Photonic Crystals"
+    journal: "Nanoscale"
+    volume: 7
+    start: "1333"
+    year: 2015
+    doi: "10.1039/c4nr05810k"
